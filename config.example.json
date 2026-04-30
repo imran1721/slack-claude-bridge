@@ -1,0 +1,35 @@
+{
+  "$schema_doc": "Copy to config.json and fill in the blanks. config.json is gitignored.",
+
+  "team_id": "T0XXXXXXXXX",
+  "learn_mode": true,
+  "allowed_users": [],
+  "allowed_channels": [],
+
+  "claude_bin": "claude",
+  "claude_timeout_ms": 0,
+  "captures_dir": "./captures",
+  "notify_port": 8765,
+  "sessions_path": "./sessions.json",
+
+  "mirror": {
+    "app_id": "A0XXXXXXXX",
+    "channel": "C0XXXXXXXXX"
+  },
+
+  "apps": {
+    "A0XXXXXXXX": {
+      "label": "my-workspace",
+      "app_token": "xapp-1-... (Slack: Basic Information -> App-Level Tokens, scope: connections:write)",
+      "bot_token": "xoxb-... (Slack: OAuth & Permissions -> Bot User OAuth Token)",
+      "cwd": "/absolute/path/to/your/worktree",
+      "branch": "optional-branch-name",
+      "dev_url": "http://localhost:3000",
+      "dev_login": {
+        "email": "you@example.com",
+        "password": "...",
+        "sign_in_path": "/sign-in"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+config.json
+sessions.json
+*.tgz
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.claude/
+captures/

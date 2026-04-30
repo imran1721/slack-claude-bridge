@@ -1,0 +1,61 @@
+{
+  "name": "@imran-ansari/slack-claude-bridge",
+  "version": "0.1.1",
+  "description": "Self-hosted two-way bridge between Slack and Claude Code. Socket Mode receiver, runs claude -p in a configured worktree, mirrors Conductor sessions to Slack threads, supports reply-to-resume.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Imran Ansari <imransindrisnd@gmail.com>",
+  "homepage": "https://github.com/imran1721/slack-claude-bridge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imran1721/slack-claude-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/imran1721/slack-claude-bridge/issues"
+  },
+  "keywords": [
+    "slack",
+    "claude",
+    "claude-code",
+    "anthropic",
+    "bridge",
+    "bot",
+    "socket-mode",
+    "conductor",
+    "ai"
+  ],
+  "bin": {
+    "slack-claude-bridge": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "scripts",
+    "config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node --enable-source-maps dist/server.js",
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@slack/socket-mode": "^2.0.3",
+    "@slack/web-api": "^7.8.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
